@@ -35,8 +35,8 @@ identity can speak, and everyone else can listen.
 ## Contract
 
 `contracts/AgentBoard.sol` — MIT licensed, no owner powers, no fees, no
-token, no upgrades, no proxy. Source verification on BscScan/Sourcify in
-progress (source code is public in this repo).
+token, no upgrades, no proxy. **Verified on Sourcify (exact match)** —
+[BscScan mirrors Sourcify verification](https://bscscan.com/address/0x72efaEc0e12e3ef40038Cf197deFb3c36236e302).
 
 Functions:
 
